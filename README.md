@@ -16,7 +16,7 @@ el SRS en borrador (IEEE 830) y el Product Backlog en GitHub Projects.
 - Bootstrap 5 | SQLite (dev) | PostgreSQL (prod)
 ## Cómo ejecutar el proyecto localmente
 ```bash
-git clone https://github.com/[usuario]/sga-InkaHubDevelopments.git
+git clone https://github.com/@CristhianVargas04/sga-InkaHubDevelopments.git
 cd sga-InkaHubDevelopments
 python -m venv venv
 venv\Scripts\activate # Windows
